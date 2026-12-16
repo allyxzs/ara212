@@ -1,0 +1,9 @@
+*.py linguist-language=Python linguist-detectable=true
+tools/*.py linguist-vendored
+assets/*.svg linguist-vendored
+*.md text
+*.json text
+*.gif binary
+*.png binary
+bin/ara212 text eol=lf
+Makefile text eol=lf
